@@ -1,0 +1,174 @@
+# WordPress GitHub OAuth Integration
+# Copyright (C) 2024
+# This file is distributed under the same license as the WordPress GitHub OAuth Integration package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress GitHub OAuth Integration 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: wp-github-oauth.php:5
+msgid "This plugin securely connects WordPress with GitHub using OAuth for seamless integration and enhanced functionality."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:45
+msgid "GitHub OAuth is not properly configured. Please check your wp-config.php file."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:85
+msgid "Invalid OAuth callback parameters."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:90
+msgid "Invalid or expired OAuth state."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:105
+msgid "Failed to exchange code for token."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:115
+msgid "No access token received from GitHub."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:130
+msgid "Failed to fetch user data from GitHub."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:140
+msgid "GitHub API request failed."
+msgstr ""
+
+#: includes/class-github-oauth-handler.php:200
+msgid "GitHub is not connected. Please connect your account first."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:50
+msgid "GitHub OAuth Integration"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:51
+msgid "GitHub OAuth"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:70
+msgid "Connecting to GitHub..."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:71
+msgid "Testing connection..."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:72
+msgid "Disconnecting..."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:73
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:95
+msgid "✅ GitHub connected successfully!"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:100
+msgid "GitHub Connection Status"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:101
+msgid "Connected"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:120
+msgid "Connect to GitHub"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:121
+msgid "Not Connected"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:125
+msgid "Connect your WordPress site to GitHub using OAuth for seamless integration and enhanced functionality."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:128
+msgid "What you can do:"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:130
+msgid "Access your GitHub repositories"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:131
+msgid "Manage files and content directly from WordPress"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:132
+msgid "Sync data between WordPress and GitHub"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:133
+msgid "Enhanced security with OAuth authentication"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:140
+msgid "Auto Connect with GitHub"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:145
+msgid "Security Notice:"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:147
+msgid "This plugin uses secure OAuth authentication. Your GitHub credentials are never stored on this server. Only authorized access tokens are encrypted and stored locally."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:155
+msgid "Configuration"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:156
+msgid "To use this plugin, you need to configure GitHub OAuth credentials in your wp-config.php file:"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:160
+msgid "Required wp-config.php settings:"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:170
+msgid "Configuration Status:"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:173
+msgid "GitHub Client ID"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:177
+msgid "GitHub Client Secret"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:181
+msgid "Encryption Key"
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:200
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:210
+msgid "Redirecting to GitHub for authorization..."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:225
+msgid "Successfully disconnected from GitHub."
+msgstr ""
+
+#: admin/class-github-oauth-admin.php:250
+msgid "Successfully connected to GitHub as %s"
+msgstr ""

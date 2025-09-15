@@ -1,0 +1,198 @@
+/**
+ * Simple WordPress CDN Integration Admin Styles
+ * Basic, working styles for the plugin
+ */
+
+/* Basic Plugin Styling */
+.wrap.cdn-integration-dashboard {
+    background: #f1f1f1;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Header */
+.cdn-admin-header {
+    background: #0073aa;
+    color: white;
+    padding: 20px;
+    margin: -20px -20px 20px -20px;
+    border-radius: 8px 8px 0 0;
+}
+
+.cdn-admin-header h1 {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Buttons */
+.cdn-button, 
+.cdn-auto-connect,
+#auto-connect-github,
+#dashboard-test-connection,
+#quick-purge-cdn {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+}
+
+.cdn-button:hover,
+.cdn-auto-connect:hover,
+#auto-connect-github:hover,
+#dashboard-test-connection:hover,
+#quick-purge-cdn:hover {
+    background: #005a87;
+    color: white;
+}
+
+.cdn-button:disabled,
+.cdn-auto-connect:disabled,
+#auto-connect-github:disabled,
+#dashboard-test-connection:disabled,
+#quick-purge-cdn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Status Cards */
+.cdn-status-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.cdn-status-card.success {
+    border-left: 4px solid #46b450;
+}
+
+.cdn-status-card.error {
+    border-left: 4px solid #dc3232;
+}
+
+.cdn-status-card.warning {
+    border-left: 4px solid #ffb900;
+}
+
+/* Three Column Layout */
+.cdn-three-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.cdn-column {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.cdn-column-header {
+    background: #f9f9f9;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.cdn-column-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.cdn-column-content {
+    padding: 15px;
+}
+
+/* Tabs */
+.cdn-tabs-nav {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 20px 0;
+}
+
+.cdn-tab-button {
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+.cdn-tab-button.active {
+    background: #0073aa;
+    color: white;
+}
+
+.cdn-tab-button:hover {
+    background: #f0f0f0;
+}
+
+.cdn-tab-button.active:hover {
+    background: #005a87;
+}
+
+.cdn-tab-pane {
+    display: none;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.cdn-tab-pane.active {
+    display: block;
+}
+
+/* Loading State */
+.loading {
+    opacity: 0.6;
+    position: relative;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cdn-three-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WordPress Admin Footer Hide */
+body.wp-cdn-integration-admin #footer-left,
+body.wp-cdn-integration-admin #footer-upgrade,
+body.wp-cdn-integration-admin #footer {
+    display: none !important;
+}

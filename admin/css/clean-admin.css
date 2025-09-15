@@ -1,0 +1,625 @@
+/**
+ * WordPress CDN Integration - Clean & Professional Admin Styles
+ * Simple, clean design that enhances the existing WordPress admin
+ * 
+ * @package WP_CDN_Integration
+ * @version 2.0.0
+ */
+/* ==========================================================================
+   ENHANCED HEADER
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-admin-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px 0;
+    border-radius: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+.wp-cdn-integration-admin .cdn-admin-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.wp-cdn-integration-admin .cdn-admin-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.wp-cdn-integration-admin .cdn-admin-icon {
+    width: 40px;
+    height: 40px;
+    background: #34495e;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-admin-title h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-admin-subtitle {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+    color: #bdc3c7;
+}
+.wp-cdn-integration-admin .cdn-admin-badge {
+    background: #34495e;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+}
+/* ==========================================================================
+   ENHANCED TABS
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-tabs-nav {
+    background: white;
+    border-radius: 4px;
+    padding: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 2px;
+    overflow-x: auto;
+    border: 1px solid #bdc3c7;
+}
+.wp-cdn-integration-admin .cdn-tab-button {
+    background: transparent;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #7f8c8d;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.wp-cdn-integration-admin .cdn-tab-button:hover {
+    background: #ecf0f1;
+    color: #2c3e50;
+}
+.wp-cdn-integration-admin .cdn-tab-button.active {
+    background: #3498db;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-tab-button .tab-icon {
+    font-size: 14px;
+}
+.wp-cdn-integration-admin .cdn-tab-button .tab-badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 1px 5px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    min-width: 16px;
+    text-align: center;
+}
+.wp-cdn-integration-admin .cdn-tab-button:not(.active) .tab-badge {
+    background: #ddd;
+    color: #666;
+}
+/* ==========================================================================
+   ENHANCED CARDS
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-card {
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: 1px solid #bdc3c7;
+}
+.wp-cdn-integration-admin .cdn-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #bdc3c7;
+    background: #ecf0f1;
+}
+.wp-cdn-integration-admin .cdn-card-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.wp-cdn-integration-admin .cdn-card-title .title-icon {
+    width: 28px;
+    height: 28px;
+    background: #0073aa;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+.wp-cdn-integration-admin .cdn-card-subtitle {
+    margin: 5px 0 0 0;
+    color: #666;
+    font-size: 13px;
+}
+.wp-cdn-integration-admin .cdn-card-content {
+    padding: 25px;
+}
+/* ==========================================================================
+   STATUS GRID
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.wp-cdn-integration-admin .cdn-status-card {
+    background: white;
+    border-radius: 4px;
+    padding: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border-left: 3px solid;
+    border: 1px solid #bdc3c7;
+}
+.wp-cdn-integration-admin .cdn-status-card.success {
+    border-left-color: #27ae60;
+}
+.wp-cdn-integration-admin .cdn-status-card.warning {
+    border-left-color: #f39c12;
+}
+.wp-cdn-integration-admin .cdn-status-card.error {
+    border-left-color: #e74c3c;
+}
+.wp-cdn-integration-admin .cdn-status-card.info {
+    border-left-color: #3498db;
+}
+.wp-cdn-integration-admin .cdn-status-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.wp-cdn-integration-admin .cdn-status-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-status-card.success .cdn-status-icon {
+    background: #27ae60;
+}
+.wp-cdn-integration-admin .cdn-status-card.warning .cdn-status-icon {
+    background: #f39c12;
+}
+.wp-cdn-integration-admin .cdn-status-card.error .cdn-status-icon {
+    background: #e74c3c;
+}
+.wp-cdn-integration-admin .cdn-status-card.info .cdn-status-icon {
+    background: #3498db;
+}
+.wp-cdn-integration-admin .cdn-status-title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+.wp-cdn-integration-admin .cdn-status-description {
+    margin: 5px 0 0 0;
+    color: #7f8c8d;
+    font-size: 12px;
+    line-height: 1.4;
+}
+/* ==========================================================================
+   ENHANCED BUTTONS
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    line-height: 1.4;
+    position: relative;
+    overflow: hidden;
+}
+.wp-cdn-integration-admin .cdn-button-primary {
+    background: #3498db;
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+.wp-cdn-integration-admin .cdn-button-primary:hover {
+    background: #2980b9;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-button-secondary {
+    background: white;
+    color: #2c3e50;
+    border: 1px solid #bdc3c7;
+}
+.wp-cdn-integration-admin .cdn-button-secondary:hover {
+    background: #ecf0f1;
+    border-color: #95a5a6;
+    color: #2c3e50;
+}
+.wp-cdn-integration-admin .cdn-button-success {
+    background: #27ae60;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-button-success:hover {
+    background: #229954;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-button-danger {
+    background: #e74c3c;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-button-danger:hover {
+    background: #c0392b;
+    color: white;
+}
+.wp-cdn-integration-admin .cdn-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* ==========================================================================
+   ENHANCED FORMS
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-form-group {
+    margin-bottom: 20px;
+}
+.wp-cdn-integration-admin .cdn-form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+    font-size: 13px;
+}
+.wp-cdn-integration-admin .cdn-form-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+    color: #1e293b;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.wp-cdn-integration-admin .cdn-form-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    transform: translateY(-1px);
+    background: white;
+    color: #1e293b;
+}
+.wp-cdn-integration-admin .cdn-form-description {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+}
+/* ==========================================================================
+   ENHANCED NOTIFICATIONS
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-notification {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid;
+}
+.wp-cdn-integration-admin .cdn-notification.success {
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    color: #065f46;
+    border-color: #10b981;
+}
+.wp-cdn-integration-admin .cdn-notification.error {
+    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    color: #991b1b;
+    border-color: #ef4444;
+}
+.wp-cdn-integration-admin .cdn-notification.warning {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    color: #92400e;
+    border-color: #f59e0b;
+}
+.wp-cdn-integration-admin .cdn-notification.info {
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    color: #1e40af;
+    border-color: #3b82f6;
+}
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .wp-cdn-integration-admin .cdn-three-columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+@media (max-width: 768px) {
+    .wp-cdn-integration-admin .cdn-admin-header-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .wp-cdn-integration-admin .cdn-tabs-nav {
+        flex-direction: column;
+        gap: 4px;
+    }
+    .wp-cdn-integration-admin .cdn-tab-button {
+        justify-content: center;
+    }
+    .wp-cdn-integration-admin .cdn-status-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .wp-cdn-integration-admin .cdn-card-content {
+        padding: 20px;
+    }
+    .wp-cdn-integration-admin .cdn-three-columns {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+@media (max-width: 480px) {
+    .wp-cdn-integration-admin .cdn-admin-header {
+        padding: 20px 0;
+    }
+    .wp-cdn-integration-admin .cdn-admin-title h1 {
+        font-size: 22px;
+    }
+    .wp-cdn-integration-admin .cdn-button {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+    .wp-cdn-integration-admin .cdn-three-columns {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .wp-cdn-integration-admin .cdn-column-content {
+        padding: 20px;
+    }
+    .wp-cdn-integration-admin .cdn-status-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==========================================================================
+   WORDPRESS ADMIN OVERRIDES
+   ========================================================================== */
+/* Hide WordPress admin footer on plugin pages */
+.wp-cdn-integration-admin #footer-left,
+.wp-cdn-integration-admin #footer-upgrade {
+    display: none !important;
+}
+/* Hide WordPress admin footer completely */
+body.wp-admin.wp-cdn-integration-admin #footer {
+    display: none !important;
+}
+/* Improve overall admin page spacing */
+.wp-cdn-integration-admin .wrap {
+    margin: 0;
+    padding: 0;
+}
+/* Fix any spacing issues */
+.wp-cdn-integration-admin .notice {
+    margin: 15px 0;
+}
+/* ==========================================================================
+   THREE COLUMN LAYOUT
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-three-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+.wp-cdn-integration-admin .cdn-column {
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #bdc3c7;
+    overflow: hidden;
+}
+.wp-cdn-integration-admin .cdn-column-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #bdc3c7;
+    background: #ecf0f1;
+}
+.wp-cdn-integration-admin .cdn-column-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.wp-cdn-integration-admin .cdn-column-title .title-icon {
+    width: 28px;
+    height: 28px;
+    background: #3498db;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+.wp-cdn-integration-admin .cdn-column-content {
+    padding: 20px;
+}
+/* ==========================================================================
+   UTILITY CLASSES
+   ========================================================================== */
+.wp-cdn-integration-admin .cdn-text-center { text-align: center; }
+.wp-cdn-integration-admin .cdn-text-left { text-align: left; }
+.wp-cdn-integration-admin .cdn-text-right { text-align: right; }
+.wp-cdn-integration-admin .cdn-mb-0 { margin-bottom: 0; }
+.wp-cdn-integration-admin .cdn-mb-1 { margin-bottom: 8px; }
+.wp-cdn-integration-admin .cdn-mb-2 { margin-bottom: 16px; }
+.wp-cdn-integration-admin .cdn-mb-3 { margin-bottom: 24px; }
+.wp-cdn-integration-admin .cdn-mt-0 { margin-top: 0; }
+.wp-cdn-integration-admin .cdn-mt-1 { margin-top: 8px; }
+.wp-cdn-integration-admin .cdn-mt-2 { margin-top: 16px; }
+.wp-cdn-integration-admin .cdn-mt-3 { margin-top: 24px; }
+.wp-cdn-integration-admin .cdn-hidden { display: none; }
+.wp-cdn-integration-admin .cdn-visible { display: block; }
+.wp-cdn-integration-admin .cdn-flex { display: flex; }
+.wp-cdn-integration-admin .cdn-flex-center { display: flex; align-items: center; justify-content: center; }
+.wp-cdn-integration-admin .cdn-flex-between { display: flex; align-items: center; justify-content: space-between; }
+/* ==========================================================================
+   FIX WORDPRESS NOTICES AND BUTTONS
+   ========================================================================== */
+/* Fix WordPress Notices */
+.wp-cdn-integration-admin .notice {
+    background: #fff !important;
+    border-left: 4px solid #00a32a !important;
+    color: #1d2327 !important;
+    padding: 12px !important;
+    margin: 15px 0 !important;
+    border-radius: 4px !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+}
+.wp-cdn-integration-admin .notice.notice-success {
+    border-left-color: #00a32a !important;
+    background: #f0f6fc !important;
+}
+.wp-cdn-integration-admin .notice.notice-error {
+    border-left-color: #d63638 !important;
+    background: #fcf0f1 !important;
+}
+.wp-cdn-integration-admin .notice.notice-warning {
+    border-left-color: #dba617 !important;
+    background: #fcf9e8 !important;
+}
+.wp-cdn-integration-admin .notice.notice-info {
+    border-left-color: #72aee6 !important;
+    background: #f0f6fc !important;
+}
+.wp-cdn-integration-admin .notice p {
+    color: #1d2327 !important;
+    margin: 0 !important;
+    font-size: 14px !important;
+}
+/* Fix Buttons */
+.wp-cdn-integration-admin .button,
+.wp-cdn-integration-admin .cdn-button,
+.wp-cdn-integration-admin #auto-connect-github,
+.wp-cdn-integration-admin #dashboard-test-connection,
+.wp-cdn-integration-admin #quick-purge-cdn {
+    background: #0073aa !important;
+    color: #ffffff !important;
+    border: 1px solid #0073aa !important;
+    border-radius: 4px !important;
+    padding: 8px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    display: inline-block !important;
+    margin: 4px !important;
+    transition: all 0.2s ease !important;
+}
+.wp-cdn-integration-admin .button:hover,
+.wp-cdn-integration-admin .cdn-button:hover,
+.wp-cdn-integration-admin #auto-connect-github:hover,
+.wp-cdn-integration-admin #dashboard-test-connection:hover,
+.wp-cdn-integration-admin #quick-purge-cdn:hover {
+    background: #005a87 !important;
+    color: #ffffff !important;
+    border-color: #005a87 !important;
+}
+.wp-cdn-integration-admin .button:disabled,
+.wp-cdn-integration-admin .cdn-button:disabled,
+.wp-cdn-integration-admin #auto-connect-github:disabled,
+.wp-cdn-integration-admin #dashboard-test-connection:disabled,
+.wp-cdn-integration-admin #quick-purge-cdn:disabled {
+    background: #cccccc !important;
+    color: #666666 !important;
+    border-color: #cccccc !important;
+    cursor: not-allowed !important;
+}
+/* Fix Secondary Buttons */
+.wp-cdn-integration-admin .button-secondary {
+    background: #f6f7f7 !important;
+    color: #2c3338 !important;
+    border-color: #dcdcde !important;
+}
+.wp-cdn-integration-admin .button-secondary:hover {
+    background: #f0f0f1 !important;
+    color: #2c3338 !important;
+    border-color: #8c8f94 !important;
+}
+/* Fix Form Elements */
+.wp-cdn-integration-admin input[type="text"],
+.wp-cdn-integration-admin input[type="email"],
+.wp-cdn-integration-admin input[type="password"],
+.wp-cdn-integration-admin textarea,
+.wp-cdn-integration-admin select {
+    background: #ffffff !important;
+    color: #2c3338 !important;
+    border: 1px solid #8c8f94 !important;
+    border-radius: 4px !important;
+    padding: 8px 12px !important;
+    font-size: 14px !important;
+}
+.wp-cdn-integration-admin input[type="text"]:focus,
+.wp-cdn-integration-admin input[type="email"]:focus,
+.wp-cdn-integration-admin input[type="password"]:focus,
+.wp-cdn-integration-admin textarea:focus,
+.wp-cdn-integration-admin select:focus {
+    border-color: #0073aa !important;
+    box-shadow: 0 0 0 1px #0073aa !important;
+    outline: none !important;
+}
+/* Fix Text Colors */
+.wp-cdn-integration-admin h1,
+.wp-cdn-integration-admin h2,
+.wp-cdn-integration-admin h3,
+.wp-cdn-integration-admin h4,
+.wp-cdn-integration-admin h5,
+.wp-cdn-integration-admin h6 {
+    color: #1d2327 !important;
+}
+/* Fix Links */
+/* WordPress Admin Footer Hide */
+body.wp-cdn-integration-admin #footer-left,
+body.wp-cdn-integration-admin #footer-upgrade,
+body.wp-cdn-integration-admin #footer {
+    display: none !important;
+}

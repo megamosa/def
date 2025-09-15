@@ -1,0 +1,467 @@
+/**
+ * License Settings Styles
+ * 
+ * @package WP_CDN_Integration
+ * @since 2.0.0
+ */
+
+/* License Status Card */
+.license-status-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.license-status-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.license-status-icon {
+    margin-right: 15px;
+}
+
+.license-status-icon .dashicons {
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+}
+
+.license-status-icon .dashicons-yes-alt {
+    color: #00a32a;
+}
+
+.license-status-icon .dashicons-warning {
+    color: #dba617;
+}
+
+.license-status-info h2 {
+    margin: 0 0 5px 0;
+    font-size: 24px;
+}
+
+.license-email {
+    color: #666;
+    margin: 0;
+}
+
+.license-expires {
+    color: #666;
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+.license-renewal-notice {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+/* License Management */
+.license-management-section,
+.usage-statistics-section,
+.feature-comparison-section,
+.upgrade-cta-section,
+.support-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.license-form {
+    margin-top: 15px;
+}
+
+/* Usage Statistics */
+.usage-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.usage-stat-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.usage-stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.usage-stat-header h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.usage-count {
+    font-weight: bold;
+    color: #495057;
+}
+
+.usage-progress-bar {
+    background: #e9ecef;
+    border-radius: 10px;
+    height: 8px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.usage-progress-fill {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.usage-status.available {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.usage-status.limit-reached {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Feature Comparison Table */
+.wp-cdn-feature-comparison {
+    margin-top: 15px;
+}
+
+.wp-cdn-feature-comparison table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.wp-cdn-feature-comparison th,
+.wp-cdn-feature-comparison td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.wp-cdn-feature-comparison .free-column {
+    text-align: center;
+    background: #f8f9fa;
+}
+
+.wp-cdn-feature-comparison .pro-column {
+    text-align: center;
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.comparison-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Upgrade CTA */
+.upgrade-cta-card {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.upgrade-cta-content h3 {
+    margin-top: 0;
+    color: #2e7d32;
+}
+
+.upgrade-cta-actions {
+    margin-top: 20px;
+}
+
+.upgrade-cta-actions .button {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.upgrade-cta-features ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.upgrade-cta-features li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+}
+
+.upgrade-cta-features .dashicons {
+    color: #28a745;
+    margin-right: 10px;
+}
+
+/* Support Links */
+.support-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.support-links .button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Upgrade Prompts */
+.wp-cdn-upgrade-prompt {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-left: 4px solid #dba617;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.upgrade-prompt-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.upgrade-prompt-header .dashicons {
+    color: #dba617;
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.upgrade-prompt-header h3 {
+    margin: 0;
+    color: #333;
+}
+
+.upgrade-prompt-content p {
+    margin: 0 0 15px 0;
+    color: #666;
+}
+
+.upgrade-prompt-actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.upgrade-prompt-features h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.upgrade-prompt-features ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.upgrade-prompt-features li {
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+}
+
+.upgrade-prompt-features .dashicons {
+    color: #28a745;
+    margin-right: 8px;
+}
+
+/* License Widget */
+.wp-cdn-license-widget {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.license-status-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.license-status-icon {
+    margin-right: 15px;
+}
+
+.license-status-icon .dashicons {
+    font-size: 28px;
+    width: 28px;
+    height: 28px;
+}
+
+.license-status-icon .dashicons-yes-alt {
+    color: #00a32a;
+}
+
+.license-status-icon .dashicons-warning {
+    color: #dba617;
+}
+
+.license-status-info h4 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.license-email {
+    color: #666;
+    margin: 0;
+    font-size: 14px;
+}
+
+.license-usage-stats {
+    margin-top: 15px;
+}
+
+.license-usage-stats h5 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.usage-stat {
+    margin-bottom: 10px;
+}
+
+.usage-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.usage-count {
+    font-weight: bold;
+    color: #495057;
+}
+
+.usage-bar {
+    background: #e9ecef;
+    border-radius: 10px;
+    height: 6px;
+    overflow: hidden;
+}
+
+.usage-fill {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.license-upgrade-cta {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.license-pro-features {
+    text-align: center;
+}
+
+.pro-status {
+    color: #00a32a;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.renewal-notice {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.renewal-notice p {
+    margin: 0 0 10px 0;
+    color: #856404;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .upgrade-cta-card {
+        grid-template-columns: 1fr;
+    }
+    
+    .support-links {
+        flex-direction: column;
+    }
+    
+    .upgrade-prompt-actions {
+        flex-direction: column;
+    }
+    
+    .upgrade-prompt-actions .button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .usage-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Animation for progress bars */
+@keyframes progressFill {
+    from { width: 0%; }
+    to { width: var(--progress-width); }
+}
+
+.usage-progress-fill,
+.usage-fill {
+    animation: progressFill 0.8s ease-out;
+}
+
+/* Hover effects */
+.usage-stat-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+
+.upgrade-cta-actions .button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Loading states */
+.license-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.license-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
